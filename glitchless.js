@@ -16,20 +16,20 @@
 
     // 2) تهيئة Glitchless بعد التحميل
     script.onload = function () {
-        if (!window.Glitchless) return; // حماية: إذا لم يُحمّل السكريبت
+        if (!window.Glitchless) return;
 
         try {
             window.glitchless = window.Glitchless.init({
-                service: 'cc-game',              // اسم اللعبة (kebab-case)
-                version: '1.0.0',                // إصدار اللعبة
+                service: 'cc-game',
+                version: '1.0.0',
                 env: /^(localhost|127\.0\.0\.1|\[::1\]|)$/.test(location.hostname)
                     ? 'dev'
                     : 'prod',
-                intake: 'https://api.glitchless.gg', // سيرفر Glitchless Cloud
-                clientToken: 'gl_pub_d9Yucz5SqdhjCnfjrQXIXRWC', // توكنك
-                privacy: 'anonymous',            // خصوصية اللاعب
-                sessionType: 'user',             // جلسة مستخدم حقيقي
-                overlay: true                    // إظهار لوحة HUD داخل اللعبة (اختياري)
+                intake: 'https://api.glitchless.gg',
+                clientToken: 'gl_pub_d9Yucz5SqdhjCnfjrQXIXRWC',
+                privacy: 'anonymous',
+                sessionType: 'user',
+                overlay: false   // ← تم الإخفاء نهائياً
             });
         } catch (e) {
             // Glitchless لا يكسر اللعبة أبداً
