@@ -1,45 +1,48 @@
 <!DOCTYPE html>
 <html lang="ar">
 <head>
-  <title>cc</title>
   <meta charset="utf-8">
-  <script src="tracker.js" defer></script>
-  <script src="glitchless.js" defer></script>
-  <meta name="description" content="our website tells u that we loves el cc so much">
-  <meta name="keywords" content="cc,love my country,sha3ban">
-  <meta name="author" content="tamago">
+  <title>cc</title>
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <link rel="stylesheet" href="cc.css">
+  <script src="tracker.js" defer></script>
+  <script src="glitchless.js" defer></script>
 </head>
 <body>
-  <br>
-  <center>
-    <img border="2px" width="50%" src="imgs/ccer.png" alt="ccer">
+
+  <div id="intro" class="screen">
+    <img src="imgs/ccer.png" alt="ccer">
     <p>يتصل...</p>
-    <audio controls loop src="ad/cc.mp3" type="audio/mp3"></audio>
-  </center>
-  <br><br><br>
+    <audio controls loop src="ad/cc.mp3"></audio>
+    <div class="buttons">
+      <a href="#reply" class="btn green">رد</a>
+      <a href="#ignore" class="btn red">تجاهل</a>
+    </div>
+    <a href="#story" class="link">من هو الزعبوزليق؟</a>
+  </div>
 
-  <table width="100%">
-    <tr>
-      <td align="left">
-        <table bgcolor="green">
-          <tr>
-            <td><font color="white"><a href="rd.html" style="color:white; text-decoration:none;">رد</a></font></td>
-          </tr>
-        </table>
-      </td>
-      <td align="right">
-        <table bgcolor="red">
-          <tr>
-            <td><font color="white"><a href="no.html" style="color:white; text-decoration:none;">تجاهل</a></font></td>
-          </tr>
-        </table>
-      </td>
-    </tr>
-  </table>
+  <div id="reply" class="screen">
+    <p><mark>الزعبوزليق بيحبك</mark></p>
+    <img src="imgs/lovecc.jpg" alt="cc">
+    <a href="#intro" class="btn back">رجوع</a>
+  </div>
 
-  <br><br><br>
-  <a href="whoiscc.html"><p align="center"><small>من هو الزعبوزليق؟</small></p></a>
+  <div id="ignore" class="screen">
+    <p><mark>الزعبوزليق التهمك</mark></p>
+    <img src="imgs/jall.jpg" alt="jall">
+    <a href="#intro" class="btn back">رجوع</a>
+  </div>
+
+  <div id="story" class="screen">
+    <h2>الزعبوزليق من عالم الشفقة</h2>
+    <p>في عالم الشفقة وُلد الزعبوزليق: لم يكن مجرد كائن ناري، بل قوة كونية صُنعت لتبيد الوجود كله.</p>
+    <p>كان أقوى مخلوق في عالمه، لكن قوته الحقيقية لم تكن في اللهب… بل في الاختيار بين الرحمة والدمار.</p>
+    <p>لما اختفى «برايم» وانكسر توازن الكون، لم يقدر أحد على مواجهة «البرقبق» غيره.</p>
+    <p>كان يحرق كل عدو يقف أمامه، وكل شعلة كانت امتحانًا لا انتصارًا.</p>
+    <p>رآه الناس وحشًا مرعبًا، لكنه في الحقيقة كان آخر خط دفاع بين الرحمة والخراب.</p>
+    <p><mark><i>الخلاصة: الزعبوزليق ليس كائنًا تقاومه… بل الكائن الذي يجعلك تختار: أن تحترق بناره، أم تتعلم من رحمته.</i></mark></p>
+    <a href="#intro" class="btn back">ارجع</a>
+  </div>
+
 </body>
 </html>
